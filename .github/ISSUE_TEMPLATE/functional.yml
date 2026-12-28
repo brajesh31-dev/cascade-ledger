@@ -1,0 +1,17 @@
+name: Interface defect
+description: Report a reproducible editing, focus, proof or layout issue.
+title: "[Interface]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Invented steps and expected behavior
+      description: Include fixed edition and control; no private code or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual result, browser and viewport
+    validations:
+      required: true
