@@ -66,6 +66,14 @@ The conceptual inspiration is the official [W3C TPAC 2025 Kobe hackathon report]
 
 Technical definitions are based on the [Selectors Level 4 specificity section](https://www.w3.org/TR/selectors-4/#specificity-rules), a W3C Working Draft, and [CSS Cascading and Inheritance Level 5 cascade sorting](https://www.w3.org/TR/css-cascade-5/#cascade-sort), a Candidate Recommendation Snapshot. The project deliberately excludes many parts of the real cascade, including layers, origin variation, scope, inline styles, inheritance, initial values, shorthand, invalid values, selectors with combinators or pseudo-classes, and animations/transitions. No standards text is copied into this repository. See [provenance](docs/PROVENANCE.md).
 
+## Verified source preview
+
+The [live proof bench](https://brajesh31-dev.github.io/cascade-ledger/) was verified at the exact [source baseline 69626bf](https://github.com/brajesh31-dev/cascade-ledger/commit/69626bfa265e08a653512695d452f1bc2197d2e6). [Pages verification](https://github.com/brajesh31-dev/cascade-ledger/actions/runs/52349762596) and [CodeQL](https://github.com/brajesh31-dev/cascade-ledger/actions/runs/52349763136) passed. The hosted browser gate completed the separate 4,608-case native CSS computed-style oracle and eight responsive interaction journeys. All ten direct public paths matched their expected bytes; an unknown route returned the exact custom HTTP 404.
+
+Actual live interaction confirmed R4 indigo and R5 sage for the default Lead proof. Disabling R4 selected R3 violet; moving R3 up selected R2 moss; marking R1 important selected rust. Re-enabling R4 without importance retained rust, and marking R4 important selected indigo. Reset restored indigo ink and sage paper. These checks demonstrate the finite precedence model, not all possible CSS behavior.
+
+The recorded security review showed zero open CodeQL, malware, Dependabot and secret-scanning alerts. See [testing and verification](docs/TESTING.md) for exact evidence and limits. Neither this sample nor the successful checks establish standards compliance or comprehensive security certification.
+
 ## Maintain the edition
 
 - [Bounded selector and cascade model](docs/MODEL.md)
