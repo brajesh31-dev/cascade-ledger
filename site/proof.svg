@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 420" role="img" aria-labelledby="title">
+<title id="title">Layered letterpress proof slips with three colored ink registrations</title>
+<rect x="118" y="40" width="430" height="344" fill="#ddd4be" stroke="#9d8b6c"/>
+<g transform="rotate(-9 295 190)"><rect x="177" y="70" width="305" height="270" fill="#383c42" opacity=".18"/><rect x="168" y="61" width="305" height="270" fill="#f6efde" stroke="#817661"/>
+<path d="M185 89h260M185 310h260" stroke="#9c927d" stroke-dasharray="3 5"/><text x="189" y="110" font-family="Georgia,serif" font-size="17" fill="#24262a">AUTHOR / NORMAL</text><text x="185" y="193" font-family="Georgia,serif" font-size="90" fill="#9b4326">Aa.</text><path d="M192 230h177M192 246h230M192 262h143" stroke="#9b4326" stroke-width="4" opacity=".65"/></g>
+<g transform="rotate(6 365 216)"><rect x="259" y="104" width="272" height="266" fill="#35373c" opacity=".19"/><rect x="251" y="96" width="272" height="266" fill="#e4e9d9" stroke="#8b8978"/><path d="M269 118h232M269 343h232" stroke="#9c927d" stroke-dasharray="3 5"/><text x="270" y="143" font-family="Georgia,serif" font-size="15" fill="#293f35">RANK / 1 · 0 · 0</text><text x="268" y="241" font-family="Georgia,serif" font-size="104" fill="#2d4168">Aa</text><path d="M274 264h195M274 282h145M274 300h217" stroke="#376b52" stroke-width="4" opacity=".7"/></g>
+<g fill="none" stroke="#7d4934" stroke-width="1.7"><path d="M95 35h34m-17-17v34M550 388h34m-17-17v34M105 280h19m-9-10v20M527 50h26m-13-13v26"/></g>
+<g stroke="#625944"><circle cx="85" cy="347" r="18" fill="#9b4326"/><circle cx="86" cy="375" r="18" fill="#376b52"/><circle cx="116" cy="367" r="18" fill="#664777"/></g>
+<text x="460" y="23" font-family="Georgia,serif" font-size="14" fill="#5c5749">PROOF: 001</text><text x="134" y="409" font-family="Georgia,serif" font-size="14" fill="#5c5749">ORDER / WEIGHT / INK</text>
+</svg>
