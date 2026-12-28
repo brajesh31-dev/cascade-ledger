@@ -1,0 +1,16 @@
+name: Cascade discrepancy
+description: Report an incorrect winner within the bounded educational CSS model.
+title: "[Model]: "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Fixed sample target, property, declarations and order
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Independently expected winner and actual trace
+    validations:
+      required: true
