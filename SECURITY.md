@@ -1,0 +1,7 @@
+# Security and privacy
+
+Cascade Ledger is a static educational model, not a general CSS sandbox or security checker. No arbitrary HTML, CSS declarations, expressions, files, URLs, user records, account, credentials, backend, storage, telemetry or remote computation is accepted. Choices are finite native controls and kept only in memory; refresh clears state. The only automatic fetch is the bundled local edition catalogue. Conceptual source links open only when selected.
+
+Content Security Policy restricts scripts, styles, images and connections to the origin and denies other resources and form destinations. Rule fields are validated against fixed selector, property, palette and boolean enumerations, with unique bounded IDs and a six-rule cap. Undo retains at most 24 snapshots. Rendering uses DOM node creation, textContent and fixed class names selected from validated values. No untrusted CSS is constructed or executed. The separately isolated test-only native CSS oracle uses internally authored literals, not user input, and is absent from the deployed site.
+
+For a suspected defect use private vulnerability reporting if enabled. Provide the affected source version and minimal invented steps; never include personal records, actual credentials or unrelated systems. Passing tests and scanning do not establish a comprehensive security guarantee or safe execution environment for arbitrary code.
