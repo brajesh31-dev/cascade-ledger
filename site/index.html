@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An independent local CSS cascade proof bench with bounded selectors, specificity, importance and source order.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/cascade-ledger/">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./proof.svg" type="image/svg+xml">
+<title>Cascade Ledger | CSS proof bench</title>
+</head>
+<body>
+<a class="skip" href="#ledger-heading">Skip to rule ledger</a>
+<header class="mast"><span class="mark">CL<span>:</span></span><span>Printer's proof · CSS studies</span><span>Vol. 01 / cascade</span></header>
+<main>
+<section class="hero">
+<div><p class="kicker">A field guide to winning declarations</p><h1>Cascade<br><i>Ledger.</i></h1><p>Stack, reorder and mark a small set of CSS rules. Watch the proof change and read precisely why each declaration wins or loses.</p></div>
+<img src="./proof.svg" alt="Original letterpress illustration of layered proof slips and colored registration marks">
+</section>
+<p id="loading" role="status">Opening the local edition…</p>
+<section id="load-error" hidden><p>Edition unavailable.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<div class="lab-head"><div><p class="kicker">01 / compose a rulebook</p><h2 id="ledger-heading" tabindex="-1">The declaration ledger</h2></div><label>Edition<select id="preset"></select></label></div>
+<p class="lede">Rules are ordered from top to bottom. Each has one property, one bounded selector and a fixed palette value. An always-present universal normal base provides defaults before these editable rules.</p>
+<div class="row-actions"><button id="add">Add declaration</button><button id="undo" class="subtle">Undo</button><button id="reset" class="subtle">Reset edition</button><span id="limit"></span></div>
+<p id="error" role="alert" hidden></p>
+<div id="rules"></div>
+<p id="blank" hidden>No editable declarations. The authored universal base still applies.</p>
+<section class="workbench">
+<div class="paper">
+<p class="kicker">02 / resulting proof</p><h2>Four sample elements.</h2>
+<div id="proofs" class="proofs"></div>
+<p class="small">Each proof shows the computed model palette; choose any element to inspect both properties and their actual ordering.</p>
+</div>
+<aside class="receipt">
+<p class="kicker">03 / winner receipt</p><h2 id="target-title">Lead paragraph</h2><p id="target-markup" class="code"></p>
+<label>Property to trace<select id="trace-property"><option value="color">color</option><option value="background-color">background-color</option></select></label>
+<div id="winners"></div>
+<p id="live" role="status" aria-live="polite"></p>
+<div id="trace"></div>
+</aside>
+</section>
+<section class="explain"><p class="kicker">04 / scope of the edition</p><h2>Importance, then specificity, then order.</h2><p>This bench uses one unlayered author origin, no inline styles, no inheritance decisions, no pseudo-classes, combinators, animations, transitions, scope, layers or arbitrary CSS. It evaluates only two independent properties over four fixed invented elements and twelve fixed simple/compound selectors. The universal base is an authored declaration, not a browser initial-value or inheritance claim.</p><p>Conceptually inspired by the official <a href="https://www.w3.org/blog/2025/what-happens-when-you-put-developers-standards-and-sushi-in-one-room/">W3C TPAC 2025 hackathon</a> CSS playground theme, not an entry, participant result or affiliation. See <a href="https://www.w3.org/TR/selectors-4/#specificity-rules">Selectors specificity</a> and <a href="https://www.w3.org/TR/css-cascade-5/#cascade-sort">Cascade sorting</a> for the broader standards.</p></section>
+</section>
+</main>
+<footer>Cascade Ledger / local educational proof / no arbitrary CSS or HTML entry, no account, uploads or storage</footer>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
