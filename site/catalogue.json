@@ -1,0 +1,23 @@
+{
+  "presets": [
+    {
+      "id":"ladder","name":"Specificity ladder",
+      "rules":[
+        {"id":"r1","selector":"p","property":"color","value":"rust","important":false,"enabled":true},
+        {"id":"r2","selector":"note","property":"color","value":"moss","important":false,"enabled":true},
+        {"id":"r3","selector":"emphasis","property":"color","value":"violet","important":false,"enabled":true},
+        {"id":"r4","selector":"lead","property":"color","value":"indigo","important":false,"enabled":true},
+        {"id":"r5","selector":"note","property":"background-color","value":"sage","important":false,"enabled":true}
+      ]
+    },
+    {
+      "id":"tie","name":"Equal rank proof",
+      "rules":[
+        {"id":"r1","selector":"note","property":"color","value":"rust","important":false,"enabled":true},
+        {"id":"r2","selector":"emphasis","property":"color","value":"violet","important":false,"enabled":true},
+        {"id":"r3","selector":"p-note","property":"background-color","value":"rose","important":false,"enabled":true}
+      ]
+    },
+    {"id":"blank","name":"Blank edition","rules":[]}
+  ]
+}
